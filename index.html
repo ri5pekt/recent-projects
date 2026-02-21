@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denis Bogdanov — Recent Projects</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="profile">
+        <img src="assets/images/other/denis.jpg" alt="Denis Bogdanov" class="profile-photo" />
+          <div class="profile-info">
+            <div class="profile-name-row">
+              <h1>Denis Bogdanov</h1>
+              <div class="profile-links">
+                <a href="mailto:denisb9@gmail.com" class="profile-link" title="denisb9@gmail.com">
+                  <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/denis-bogdanov-76004b3a/" target="_blank" rel="noopener" class="profile-link" title="LinkedIn">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+              </div>
+            </div>
+            <p class="profile-tagline">Full-Stack Web Developer</p>
+          </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-heading">
+    <div class="container">
+      <h2 class="page-title">A collection of tools and apps built recently</h2>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+
+      <!-- =========================================
+           PROJECT: PFM Marketing
+           ========================================= -->
+      <article class="project-card" id="pfm-marketing">
+
+        <div class="project-head">
+          <div class="project-icon">⚙️</div>
+          <div class="project-meta">
+            <h2>PFM Marketing</h2>
+            <p class="project-tagline">Meta campaign automation &amp; rule engine for a marketing team</p>
+          </div>
+        </div>
+
+        <div class="project-stack">
+          <span class="stack-label">Stack</span>
+          <span class="tag accent">Python</span>
+          <span class="tag accent">FastAPI</span>
+          <span class="tag accent">Vue.js 3</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Redis</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Meta API</span>
+        </div>
+
+        <div class="project-description">
+          <p>
+            An internal tool built for a marketing department to automate the management of Meta (Facebook/Instagram) advertising campaigns. Instead of manually monitoring ad performance every day, the team can define rule-based logic that runs on a schedule and takes automated actions — pausing ads, adjusting budgets, or reactivating campaigns based on real-time metrics.
+          </p>
+          <p>Key capabilities include:</p>
+          <ul class="feature-list">
+            <li>Rule builder with multiple conditions, each with its own time range for data fetching</li>
+            <li>CPP Winning Days — tracks how many days Cost Per Purchase stayed below a threshold</li>
+            <li>Active Ads counter — conditions based on number of currently active ads in a set</li>
+            <li>Cron-scheduled rule execution with full execution logs and condition breakdowns</li>
+            <li>Manual rule testing before activating on live campaigns</li>
+            <li>Support for 12 standard automation rule types (Auto Optimizer, Stop-Loss, Winners Booster, Scaling, etc.)</li>
+            <li>Modular backend with dedicated modules for API client, condition evaluator, and action executor</li>
+          </ul>
+        </div>
+
+        <div class="project-screenshots">
+          <p class="screenshots-label">Screenshots</p>
+          <div class="screenshots-grid">
+            <div class="screenshot-thumb">
+              <img
+                src="assets/images/pfm-marketing/Screenshot 2026-02-21 193803.png"
+                alt="PFM Marketing screenshot 1"
+                loading="lazy"
+              />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img
+                src="assets/images/pfm-marketing/Screenshot 2026-02-21 193839.png"
+                alt="PFM Marketing screenshot 2"
+                loading="lazy"
+              />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img
+                src="assets/images/pfm-marketing/Screenshot 2026-02-21 193952.png"
+                alt="PFM Marketing screenshot 3"
+                loading="lazy"
+              />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img
+                src="assets/images/pfm-marketing/Screenshot 2026-02-21 194221.png"
+                alt="PFM Marketing screenshot 4"
+                loading="lazy"
+              />
+              <div class="overlay">🔍</div>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- =========================================
+           PROJECT: PFM Surveys
+           ========================================= -->
+      <article class="project-card" id="pfm-surveys">
+
+        <div class="project-head">
+          <div class="project-icon">📋</div>
+          <div class="project-meta">
+            <h2>PFM Surveys</h2>
+            <p class="project-tagline">Self-hosted survey platform with embeddable widgets and real-time analytics</p>
+          </div>
+        </div>
+
+        <div class="project-stack">
+          <span class="stack-label">Stack</span>
+          <span class="tag accent">TypeScript</span>
+          <span class="tag accent">Node.js</span>
+          <span class="tag accent">Fastify</span>
+          <span class="tag accent">Vue.js 3</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Redis</span>
+          <span class="tag">Docker</span>
+        </div>
+
+        <div class="project-description">
+          <p>
+            A production-ready, self-hosted survey platform. Surveys are embedded on any website via a lightweight async widget (~27KB), and all responses are collected through a secure, non-blocking ingestion pipeline. The admin dashboard provides a full survey management experience with real-time analytics and team access control.
+          </p>
+          <p>Key capabilities include:</p>
+          <ul class="feature-list">
+            <li>Visual survey builder with live preview — radio buttons, multiple choice, and text input question types</li>
+            <li>Radio question enhancements — optional comment fields, answer randomization with pinnable options</li>
+            <li>Advanced targeting — URL patterns, time-on-page triggers, sampling rates, and per-user frequency caps</li>
+            <li>HMAC-signed embed requests — prevents spoofing and replay attacks</li>
+            <li>Async event ingestion — API queues events in Redis (BullMQ), worker enriches with geolocation and writes to DB</li>
+            <li>Real-time analytics — bar charts, percentage breakdowns, individual response viewer with browser, OS, location, and page URL</li>
+            <li>Multi-tenant architecture — multiple sites and clients with isolated data</li>
+            <li>Team management — invite-only access with email invitations, JWT-based sessions</li>
+            <li>CSV / XLSX export of all responses</li>
+          </ul>
+        </div>
+
+        <div class="project-screenshots">
+          <p class="screenshots-label">Screenshots</p>
+          <div class="screenshots-grid">
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-surveys/Screenshot 2026-02-21 202019.png" alt="PFM Surveys screenshot 1" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-surveys/Screenshot 2026-02-21 202047.png" alt="PFM Surveys screenshot 2" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-surveys/Screenshot 2026-02-21 202131.png" alt="PFM Surveys screenshot 3" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-surveys/Screenshot 2026-02-21 202229.png" alt="PFM Surveys screenshot 4" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-surveys/Screenshot 2026-02-21 202432.png" alt="PFM Surveys screenshot 5" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- =========================================
+           PROJECT: PFM Panel
+           ========================================= -->
+      <article class="project-card" id="pfm-panel">
+
+        <div class="project-head">
+          <div class="project-icon">🗂️</div>
+          <div class="project-meta">
+            <h2>PFM Panel</h2>
+            <p class="project-tagline">Custom WooCommerce admin panel for easier management and faster workflows</p>
+          </div>
+        </div>
+
+        <div class="project-stack">
+          <span class="stack-label">Stack</span>
+          <span class="tag accent">WordPress Plugin</span>
+          <span class="tag accent">PHP</span>
+          <span class="tag accent">Vue.js 3</span>
+          <span class="tag">WooCommerce</span>
+          <span class="tag">WP REST API</span>
+        </div>
+
+        <div class="project-description">
+          <p>
+            A WordPress plugin that replaces the default WooCommerce admin interface with a purpose-built internal panel. The frontend is a Vue.js SPA embedded directly inside the WordPress admin, communicating with a custom REST API built on top of WooCommerce.
+          </p>
+          <p>The panel covers the full operations workflow across 8 sections:</p>
+          <ul class="feature-list">
+            <li><strong>Orders</strong> — filterable order list with warehouse, export status, address status, and date range filters; refund flow; address revalidation</li>
+            <li><strong>Subscriptions</strong> — full subscription management with pause, resume, cancel actions and item editing</li>
+            <li><strong>Customers</strong> — customer detail view with linked orders and subscriptions</li>
+            <li><strong>Replacement Orders</strong> — dedicated workflow for tracking and processing product replacements</li>
+            <li><strong>Coupons</strong> — coupon lookup and management</li>
+            <li><strong>Statistics</strong> — order count charts with time series view using ECharts</li>
+            <li><strong>Reports</strong> — generate and download CSV/TXT reports (priority orders, refunds, tax verification, external export, and more)</li>
+            <li><strong>Admin Activity</strong> — role-gated log of admin actions across the panel</li>
+          </ul>
+        </div>
+
+        <div class="project-screenshots">
+          <p class="screenshots-label">Screenshots</p>
+          <div class="screenshots-grid" id="pfm-panel-screenshots">
+            <div class="screenshot-thumb">
+              <img
+                src="assets/images/pfm-panel/Screenshot 2026-02-21 195707.png"
+                alt="PFM Panel screenshot 1"
+                loading="lazy"
+              />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img
+                src="assets/images/pfm-panel/Screenshot 2026-02-21 195822.png"
+                alt="PFM Panel screenshot 2"
+                loading="lazy"
+              />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img
+                src="assets/images/pfm-panel/Screenshot 2026-02-21 195923.png"
+                alt="PFM Panel screenshot 3"
+                loading="lazy"
+              />
+              <div class="overlay">🔍</div>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- =========================================
+           PROJECT: OB Inventory
+           ========================================= -->
+      <article class="project-card" id="ob-inventory">
+
+        <div class="project-head">
+          <div class="project-icon">📦</div>
+          <div class="project-meta">
+            <h2>OB Inventory</h2>
+            <p class="project-tagline">Multi-warehouse inventory management with WooCommerce sync</p>
+          </div>
+        </div>
+
+        <div class="project-stack">
+          <span class="stack-label">Stack</span>
+          <span class="tag accent">TypeScript</span>
+          <span class="tag accent">Node.js</span>
+          <span class="tag accent">Fastify</span>
+          <span class="tag accent">Vue.js 3</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Drizzle ORM</span>
+          <span class="tag">Redis</span>
+          <span class="tag">Docker</span>
+          <span class="tag">WooCommerce</span>
+        </div>
+
+        <div class="project-description">
+          <p>
+            A full-stack inventory management system built as a monorepo (pnpm workspaces). It tracks stock levels across multiple warehouses, records every movement in a ledger, and syncs products and orders from WooCommerce stores automatically via a companion WordPress plugin.
+          </p>
+          <p>Key capabilities include:</p>
+          <ul class="feature-list">
+            <li>Per-warehouse stock view with real-time quantity tracking</li>
+            <li>Full inventory ledger — every receive, transfer, sale, return, and adjustment is logged</li>
+            <li>Stock transfers between warehouses with status tracking</li>
+            <li>Sales recording across multiple types: direct, partner, and WooCommerce orders</li>
+            <li>WooCommerce integration via a lightweight webhook plugin — products and orders sync automatically</li>
+            <li>User management with role-based access</li>
+            <li>Shared Drizzle ORM schema package used by both the API and the background worker</li>
+          </ul>
+        </div>
+
+        <div class="project-screenshots">
+          <p class="screenshots-label">Screenshots</p>
+          <div class="screenshots-grid">
+            <div class="screenshot-thumb">
+              <img src="assets/images/ob-inventory/Screenshot 2026-02-21 200602.png" alt="OB Inventory screenshot 1" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/ob-inventory/Screenshot 2026-02-21 200651.png" alt="OB Inventory screenshot 2" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/ob-inventory/Screenshot 2026-02-21 200721.png" alt="OB Inventory screenshot 3" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/ob-inventory/Screenshot 2026-02-21 200745.png" alt="OB Inventory screenshot 4" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/ob-inventory/Screenshot 2026-02-21 200821.png" alt="OB Inventory screenshot 5" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/ob-inventory/Screenshot 2026-02-21 200850.png" alt="OB Inventory screenshot 6" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- =========================================
+           PROJECT: PFM Tools
+           ========================================= -->
+      <article class="project-card" id="pfm-tools">
+
+        <div class="project-head">
+          <div class="project-icon">🧰</div>
+          <div class="project-meta">
+            <h2>PFM Tools</h2>
+            <p class="project-tagline">Internal toolset for sales tax processing, inventory exports, and marketplace data</p>
+          </div>
+        </div>
+
+        <div class="project-stack">
+          <span class="stack-label">Stack</span>
+          <span class="tag accent">Python</span>
+          <span class="tag accent">FastAPI</span>
+          <span class="tag accent">Vue.js 3</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Redis</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Google Sheets API</span>
+        </div>
+
+        <div class="project-description">
+          <p>
+            A collection of internal tools built to automate repetitive data tasks — processing tax reports, comparing order data across systems, aggregating inventory from multiple fulfillment sources, and exporting everything to CSV or Google Sheets on a schedule.
+          </p>
+          <p>Key capabilities include:</p>
+          <ul class="feature-list">
+            <li>Sales tax processing — upload CSV files and generate reconciled tax reports</li>
+            <li>Order comparison tool — match orders between an external compliance CSV and WooCommerce, with timezone normalization and country filtering</li>
+            <li>Inventory aggregation — pull stock data from multiple fulfillment APIs and export as CSV or directly to Google Sheets</li>
+            <li>Marketplace order exports — fetch and format order data for external marketplace reporting</li>
+            <li>Scheduled exports — cron-style scheduling (minute, daily, weekly, monthly) with configurable frequency and export destination</li>
+            <li>Background job processing via Redis Queue with a separate worker and scheduler service</li>
+            <li>Google Sheets OAuth integration — write to sheets directly from any export tool</li>
+          </ul>
+        </div>
+
+        <div class="project-screenshots">
+          <p class="screenshots-label">Screenshots</p>
+          <div class="screenshots-grid">
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-tools/Screenshot 2026-02-21 201445.png" alt="PFM Tools screenshot 1" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-tools/Screenshot 2026-02-21 201521.png" alt="PFM Tools screenshot 2" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/pfm-tools/Screenshot 2026-02-21 201549.png" alt="PFM Tools screenshot 3" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- =========================================
+           PROJECT: Mafia Game AI
+           ========================================= -->
+      <article class="project-card" id="mafia-game-ai">
+
+        <div class="project-head">
+          <div class="project-icon">🎭</div>
+          <div class="project-meta">
+            <h2>Mafia Game AI</h2>
+            <p class="project-tagline">Personal project — autonomous Mafia game where 10 AI players play against each other in real time</p>
+          </div>
+        </div>
+
+        <div class="project-stack">
+          <span class="stack-label">Stack</span>
+          <span class="tag accent">TypeScript</span>
+          <span class="tag accent">Node.js</span>
+          <span class="tag accent">NestJS</span>
+          <span class="tag accent">Vue.js 3</span>
+          <span class="tag">OpenAI API</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Redis</span>
+          <span class="tag">Docker</span>
+          <span class="tag">TTS</span>
+          <span class="tag">SSE</span>
+        </div>
+
+        <div class="project-description">
+          <p>
+            A fully autonomous Mafia game simulator where all 10 players are controlled by an LLM. Each player has a role (Town, Sheriff, Mafia, Mafia Boss), a unique name and persona, and makes decisions independently through OpenAI API calls — speaking, nominating, voting, and plotting, all without any human input.
+          </p>
+          <p>Key capabilities include:</p>
+          <ul class="feature-list">
+            <li>Full Mafia game loop — Day Discussion, Day Voting, Tie-breaker, Night phase, Sheriff investigation, elimination speeches</li>
+            <li>Per-player AI decisions at every phase: what to say, who to nominate, who to vote for, who to kill</li>
+            <li>Each AI player receives a role-aware context log and acts based on what it knows (or suspects)</li>
+            <li>Real-time event streaming to the frontend via SSE — chat and game state update live as events arrive</li>
+            <li>Text-to-Speech integration — player speech is synthesized into audio</li>
+            <li>Game table UI with positioned player avatars, phase indicator, and live chat panel</li>
+            <li>Full event log persisted to PostgreSQL — every action, vote, and elimination is recorded</li>
+          </ul>
+        </div>
+
+        <div class="project-screenshots">
+          <p class="screenshots-label">Screenshots</p>
+          <div class="screenshots-grid">
+            <div class="screenshot-thumb">
+              <img src="assets/images/mafia-game-ai/Screenshot 2026-02-21 203942.png" alt="Mafia Game AI screenshot 1" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+            <div class="screenshot-thumb">
+              <img src="assets/images/mafia-game-ai/Screenshot 2026-02-21 204143.png" alt="Mafia Game AI screenshot 2" loading="lazy" />
+              <div class="overlay">🔍</div>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- More project cards will go here -->
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Denis Bogdanov &mdash;
+      <a href="mailto:denisb9@gmail.com" title="denisb9@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/denis-bogdanov-76004b3a/" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      &mdash; 2026
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+      <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous">&#8249;</button>
+      <img id="lightbox-img" src="" alt="Screenshot preview" />
+      <button class="lightbox-nav next" id="lightbox-next" aria-label="Next">&#8250;</button>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
